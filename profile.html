@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Profile - Museum Benteng Vredeburg</title>
+  <link rel="stylesheet" href="/vredenbug.css" />
+  <style>
+
+    :root {
+      --accent: #3a3a3a;
+      --card: #ffffffcc;
+      --shadow: rgba(0, 0, 0, 0.15);
+      font-family: 'Segoe UI', Roboto, "Helvetica Neue", Arial;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: url("https://i.pinimg.com/736x/29/9b/9a/299b9a3a47ea60b28278c1f3865c06d0.jpg") center/cover no-repeat;
+      filter: brightness(70%);
+      opacity: 0.5;
+      z-index: -1;
+    }
+
+    .content {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+
+    h1.logo {
+      font-size: 56px;
+      letter-spacing: 2px;
+      margin: 0 0 20px 0;
+      font-weight: 900;
+      text-align: center;
+      animation: fadeUp 0.9s ease both;
+    }
+
+    .section {
+      margin-top: 60px;
+      animation: fadeUp 1.2s ease both;
+    }
+
+    .section-title {
+      font-weight: 800;
+      font-size: 26px;
+      margin-bottom: 14px;
+      text-align: center;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px var(--shadow);
+      line-height: 1.6;
+      backdrop-filter: blur(5px);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    ul { margin: 0; padding-left: 20px; }
+
+    .photo {
+      width: 100%;
+      height: 500px;
+      border-radius: 20px;
+      overflow: hidden;
+      position: relative;
+      box-shadow: 0 12px 30px rgba(20, 20, 40, 0.2);
+      margin-top: 40px;
+    }
+
+    .photo img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      filter: blur(10px);
+      transform: translateX(100%);
+      animation: slideShow 16s infinite;
+    }
+
+    .photo img:nth-child(1) { animation-delay: 0s; }
+    .photo img:nth-child(2) { animation-delay: 4s; }
+    .photo img:nth-child(3) { animation-delay: 8s; }
+    .photo img:nth-child(4) { animation-delay: 12s; }
+
+    @keyframes slideShow {
+      0% { opacity: 0; filter: blur(8px); transform: translateX(50px); }
+      5% { opacity: 1; filter: blur(0); transform: translateX(0); }
+      25% { opacity: 1; filter: blur(0); transform: translateX(0); }
+      30% { opacity: 0; filter: blur(8px); transform: translateX(-50px); }
+      100% { opacity: 0; filter: blur(8px); transform: translateX(-50px); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    @media (max-width: 800px) {
+      .grid-2 { grid-template-columns: 1fr; }
+      .photo { height: 320px; }
+      h1.logo { font-size: 42px; }
+    }
+  </style>
+</head>
+<body class="bdp">
+
+  <header>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="vredeburg-logo.png" alt="logo museum" />
+    </div>
+    <div>
+      <h1 class="site-title">Museum Benteng Vredeburg</h1>
+    </div>
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="/kel3/diorama.html">DIORAMA</a></li>
+      <li><a href="profile.html">PROFILE</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+  </nav>
+</header>
+  <div class="content">
+    <h1 class="logo">PROFILE</h1>
+
+    <div class="photo">
+      <img src="https://i.pinimg.com/736x/29/9b/9a/299b9a3a47ea60b28278c1f3865c06d0.jpg" alt="Benteng Vredeburg 1">
+      <img src="https://i.pinimg.com/736x/e5/1a/4d/e51a4dfda55a6edafa4e7b676bbc2051.jpg" alt="Benteng Vredeburg 2">
+      <img src="https://i.pinimg.com/736x/8c/d9/21/8cd92122bb24334de14265197abea33d.jpg" alt="Benteng Vredeburg 3">
+      <img src="https://i.pinimg.com/736x/18/25/69/18256973246b5cfc2065692cd420c605.jpg" alt="Benteng Vredeburg 4">
+    </div>
+
+    <div class="section">
+      <div class="section-title">LATAR BELAKANG</div>
+      <div class="card">
+        Benteng Vredeburg merupakan salah satu peninggalan bersejarah yang terletak di pusat Kota Yogyakarta. Benteng ini dibangun pada tahun 1760 atas perintah Sri Sultan Hamengkubuwono I atas permintaan Gubernur Belanda Nicholas Hartingh. Awalnya berfungsi sebagai benteng pertahanan dan sarana pengawasan terhadap Keraton Yogyakarta oleh pemerintah kolonial Belanda. Seiring berjalannya waktu, Benteng Vredeburg beralih fungsi menjadi museum perjuangan nasional yang menampilkan berbagai diorama serta koleksi sejarah perjuangan bangsa Indonesia dalam merebut dan mempertahankan kemerdekaan. 
+      </div>
+    </div>
+
+    <div class="section grid-2">
+      <div>
+        <div class="section-title">VISI</div>
+        <div class="card">
+          Menjadikan Museum Benteng Vredeburg Yogyakarta sebagai ruang jelajah warisan budaya dan sejarah yang interaktif serta berkolaborasi aktif mendorong daya cipta, perubahan sosial, dan pembangunan karakter berbudaya.
+        </div>
+      </div>
+
+      <div>
+        <div class="section-title">MISI</div>
+        <div class="card">
+          <ul>
+            <li>Mengembangkan wawasan sejarah melalui edukasi interaktif dan membangun komunitas.</li>
+            <li>Menjalin kemitraan dengan berbagai pihak berbasis kolaborasi dan kepercayaan.</li>
+            <li>Mewujudkan ruang ekspresi dan interaksi budaya yang inklusif dan mudah diakses.</li>
+            <li>Menjadi destinasi wisata edukatif pilihan masyarakat.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">HARGA TIKET MASUK</div>
+      <div class="card">
+        <ul>
+          <b>Senin-Kamis</b> <b>08.00-20.00 WIB</b></li>
+          <li>Anak-Anak: Rp10.000</li>
+          <li>Dewasa: Rp15.000</li>
+          <li>Foreigner: Rp30.000</li>
+          <b>Jumat-Minggu</b> <b>08.00-16.00 WIB</b></li>
+          <li>Anak-Anak: Rp15.000</li>
+          <li>Dewasa: Rp20.000</li>
+          <li>Foreigner: Rp40.000</li>
+          <b>Jumat-Minggu</b> <b>16.01-21.00 WIB</b></li>
+          <li>Dewasa: Rp20.000</li>
+          <li>Anak-Anak: Rp25.000</li>
+          <li>Foreigner: Rp50.000</li>
+        </ul>
+        <p style="margin-top:10px;">Harga tiket dapat berubah sewaktu-waktu sesuai kebijakan pengelola museum.</p>
+      </div>
+    </div>
+  </div>
+  <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <div class="logo">
+                    <img src="vredeburg-logo.png" alt="logo museum">
+                </div>
+                <h3>MUSEUM BENTENG <br> VREDEBURG YOGYAKARTA</h3>
+                <p>Terima kasih telah mengunjungi website ini.</p>
+            </div>
+            <div class="footer-right">
+                <h4>OFFICIAL INFORMATION</h4>
+                <ul>
+                    <li>
+                        <a href="https://www.instagram.com/museum.benteng.vredeburg" target="_blank">
+                            <span class="icon">📷</span> museum.benteng.vredeburg (IG)
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:vredeburg@kemdikbud.go.id">
+                            <span class="icon">📧</span> vredeburg@kemendikbud.go.id
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://vredeburg.id" target="_blank">
+                            <span class="icon">🌐</span> https://vredeburg.id
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <hr>
+            <p>2025 © PWM A Kelompok 3 | All Right Reserved</p>
+        </div>
+    </footer>
+</body>

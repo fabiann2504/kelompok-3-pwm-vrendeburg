@@ -1,0 +1,53 @@
+const d1 = document.getElementById('d1')
+const dio1 = document.getElementById('dio1')
+const d2 = document.getElementById('d2')
+const dio2 = document.getElementById('dio2')
+const d3 = document.getElementById('d3')
+const dio3 = document.getElementById('dio3')
+const d4 = document.getElementById('d4')
+const dio4 = document.getElementById('dio4')
+
+
+
+
+d1.addEventListener('click', () => {
+    d1.classList.add('c1')
+    d2.classList.remove('c2')
+    d3.classList.remove('c3')
+    d4.classList.remove('c4')
+    dio1.classList.add('cio1')
+    dio2.classList.remove('cio2')
+    dio3.classList.remove('cio3')
+    dio4.classList.remove('cio4')
+    
+})
+d2.addEventListener('click', () => {
+    d1.classList.remove('c1')
+    d2.classList.add('c2')
+    d3.classList.remove('c3')
+    d4.classList.remove('c4')
+    dio1.classList.remove('cio1')
+    dio2.classList.add('cio2')
+    dio3.classList.remove('cio3')
+    dio4.classList.remove('cio4')
+})
+d3.addEventListener('click', () => {
+    d1.classList.remove('c1')
+    d2.classList.remove('c2')
+    d3.classList.add('c3')
+    d4.classList.remove('c4')
+    dio1.classList.remove('cio1')
+    dio2.classList.remove('cio2')
+    dio3.classList.add('cio3')
+    dio4.classList.remove('cio4')
+})
+d4.addEventListener('click', () => {
+    d1.classList.remove('c1')
+    d2.classList.remove('c2')
+    d3.classList.remove('c3')
+    d4.classList.add('c4')
+    dio1.classList.remove('cio1')
+    dio2.classList.remove('cio2')
+    dio3.classList.remove('cio3')
+    dio4.classList.add('cio4')
+})
